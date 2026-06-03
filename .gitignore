@@ -1,19 +1,21 @@
-# Godot 4+ specific ignores
+# Godot
 .godot/
 *.tmp
 *.import
 
 # Godot-specific files
 export.cfg
-export_presets.cfg.cfg
+export_presets.cfg
 
 # Exported games
 export/
 build/
+dist/
 
 # OS-specific files
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # IDE files
 .vscode/
@@ -22,9 +24,8 @@ Thumbs.db
 *.swo
 *~
 
-# Python
-__pycache__/
-*.pyc
-
 # Logs
 *.log
+
+# Dependencies
+node_modules/
