@@ -1,0 +1,75 @@
+[gd_scene load_steps=2 format=3 uid="uid://main001"]
+
+[ext_resource type="Script" path="res://Game.gd" id="1_game"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -350.0
+offset_right = 400.0
+offset_bottom = 350.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_game")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.95, 0.95, 0.95, 1)
+
+[node name="UI" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 80.0
+grow_horizontal = 2
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="UI"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "扫雷游戏"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MineLabel" type="Label" parent="UI"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "剩余地雷: 10"
+horizontal_alignment = 1
+
+[node name="StatusLabel" type="Label" parent="UI"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "游戏中..."
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="UI"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "重新开始"
+
+[node name="GridContainer" type="GridContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.0
+offset_top = -175.0
+offset_right = 225.0
+offset_bottom = 275.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0

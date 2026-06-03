@@ -1,0 +1,13 @@
+{
+  "config_version": 4,
+  "export_presets": {
+    "Web": {
+      "export_path": "export/index.html",
+      "platform": "Web",
+      "runnable": true,
+      "options": {
+        "html/canvas_resize_policy": 2
+      }
+    }
+  }
+}

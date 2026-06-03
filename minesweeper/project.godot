@@ -1,0 +1,20 @@
+; Engine Configuration File
+; Godot version: 4.3
+
+[application]
+config/name="扫雷游戏"
+config/description="使用 Godot 开发的经典扫雷游戏"
+config/version="1.0.0"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.svg"
+run/main_scene="res://main.tscn"
+
+[display]
+window/size/viewport_width=800
+window/size/viewport_height=700
+window/size/resizable=false
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
